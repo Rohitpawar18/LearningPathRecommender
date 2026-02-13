@@ -1,0 +1,74 @@
+[
+  {
+    "id": "py-basics",
+    "title": "Python Fundamentals",
+    "level": "beginner",
+    "tags": ["python", "basics"],
+    "duration_hours": 3.0,
+    "prerequisites": [],
+    "summary": "Syntax, data types, and control flow to prepare for applied AI work."
+  },
+  {
+    "id": "ds-core",
+    "title": "Data Structures for ML",
+    "level": "intermediate",
+    "tags": ["python", "data"],
+    "duration_hours": 4.0,
+    "prerequisites": ["py-basics"],
+    "summary": "Lists, dicts, and vector operations for model pipelines."
+  },
+  {
+    "id": "ml-found",
+    "title": "Machine Learning Foundations",
+    "level": "intermediate",
+    "tags": ["ml", "models"],
+    "duration_hours": 5.0,
+    "prerequisites": ["py-basics"],
+    "summary": "Supervised learning basics, evaluation, and overfitting."
+  },
+  {
+    "id": "prompt-engineering",
+    "title": "Prompt Engineering Studio",
+    "level": "intermediate",
+    "tags": ["ai", "prompting"],
+    "duration_hours": 3.5,
+    "prerequisites": ["py-basics"],
+    "summary": "Design, test, and refine prompts for reliable agent behavior."
+  },
+  {
+    "id": "agent-ops",
+    "title": "AI Agents Essentials",
+    "level": "intermediate",
+    "tags": ["ai", "agents"],
+    "duration_hours": 5.5,
+    "prerequisites": ["prompt-engineering"],
+    "summary": "Tool use, memory, and planning patterns for autonomous agents."
+  },
+  {
+    "id": "rag-lab",
+    "title": "RAG for Learning Catalogs",
+    "level": "intermediate",
+    "tags": ["ai", "retrieval"],
+    "duration_hours": 4.0,
+    "prerequisites": ["prompt-engineering"],
+    "summary": "Indexing and retrieval strategies to compress large catalogs."
+  },
+  {
+    "id": "evaluation",
+    "title": "Evaluation and Guardrails",
+    "level": "intermediate",
+    "tags": ["ai", "safety"],
+    "duration_hours": 3.0,
+    "prerequisites": ["agent-ops"],
+    "summary": "Scoring, rubrics, and checks for agent output quality."
+  },
+  {
+    "id": "capstone",
+    "title": "Learning Path Capstone",
+    "level": "intermediate",
+    "tags": ["agents", "project"],
+    "duration_hours": 4.0,
+    "prerequisites": ["agent-ops", "evaluation"],
+    "summary": "Build a full recommendation pipeline with analytics."
+  }
+]

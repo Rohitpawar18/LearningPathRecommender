@@ -1,0 +1,12 @@
+{
+  "sample_profiles": [
+    {
+      "name": "Ava",
+      "level": "intermediate",
+      "goals": ["ai agents", "personalized learning"],
+      "completed_courses": ["py-basics"],
+      "available_hours_per_day": 1.5,
+      "focus_tags": ["ai", "agents"]
+    }
+  ]
+}
